@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171815">
+  <meta name="description" content="Contact CLUCIA. for inquiries and collaborations.">
+  <title>CLUCIA. — Let's Connect</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #171815;
+      --foreground: #f3efe7;
+      --muted: #c9c1b5;
+      --line: rgba(201, 193, 181, 0.35);
+      --accent: #d7b98e;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-height: 100%; scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .site-header {
+      width: min(100% - 48px, 1120px);
+      margin: 0 auto;
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.2em;
+    }
+
+    main {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding: 56px 24px 88px;
+    }
+
+    .contact {
+      width: min(100%, 680px);
+      text-align: center;
+    }
+
+    .section-number {
+      margin-bottom: 24px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.22em;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(42px, 8vw, 72px);
+      font-weight: 400;
+      letter-spacing: -0.045em;
+    }
+
+    .section-text {
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .contact-button {
+      display: inline-flex;
+      min-width: 190px;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      color: var(--foreground);
+      font-size: 11px;
+      letter-spacing: 0.17em;
+      text-decoration: none;
+      transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+    }
+
+    .contact-button:hover {
+      border-color: var(--accent);
+      background: rgba(215, 185, 142, 0.08);
+      color: var(--accent);
+    }
+
+    .contact-button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .contact-detail {
+      margin: -4px 0 8px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .site-footer {
+      padding: 24px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      .site-header { width: min(100% - 40px, 1120px); padding: 24px 0; }
+      main { padding: 40px 20px 64px; }
+      .section-text { font-size: 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="home">CLUCIA.</header>
+
+  <main>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-number">05 / CONTACT</div>
+      <h1 class="section-title" id="contact-title">Let's Connect.</h1>
+      <p class="section-text">
+        Thank you for visiting my personal website.<br>
+        For inquiries and collaborations, feel free to contact me.
+      </p>
+
+      <div class="contact-actions">
+        <a href="mailto:hello980805@gmail.com" class="contact-button">EMAIL ME</a>
+        <p class="contact-detail">hello980805@gmail.com</p>
+
+        <a href="tel:0901080267" class="contact-button">CALL ME</a>
+        <p class="contact-detail">0901-080-267</p>
+
+        <a href="#home" class="contact-button">BACK TO TOP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="year">2026</span> CLUCIA.</footer>
+</body>
+</html>
